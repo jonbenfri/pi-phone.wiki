@@ -1,6 +1,6 @@
 # Raspberry Pi Connections
 
-![Raspberry Pi 3 B+ showing pin connections](https://github.com/jonathanbfriedman/pi-phone/raw/master/photos/raspberry-pi-pin-connections.jpg)
+![Raspberry Pi 3 B+ showing pin connections](https://github.com/jonbenfri/pi-phone/raw/master/photos/raspberry-pi-pin-connections.jpg)
 
 ## Audio
 * Connect white extender cable to Pi's audio jack
@@ -25,7 +25,7 @@
 
 # Circuit Board Connections
 
-![Circuit board closeup showing connections](https://raw.githubusercontent.com/jonathanbfriedman/pi-phone/master/photos/circuit-board.jpg)
+![Circuit board closeup showing connections](https://raw.githubusercontent.com/jonbenfri/pi-phone/master/photos/circuit-board.jpg)
 
 ## Ringing generator power (Kyocera power adapter)
 * female micro USB connector with red and black wires and blue jacket
