@@ -54,7 +54,7 @@
 
 ## WiFi Direct Connection (basic)
 
-1. Log onto `Phone` WiFi network with password `blackswan`
+1. Log onto `Phone` WiFi network with password `PASSWORD`
 1. Open up file browser ("Finder" on mac)
 1. Enter URL in address bar:
   `smb://Phone/phone`
