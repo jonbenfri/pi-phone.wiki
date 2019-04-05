@@ -60,7 +60,7 @@
   `smb://Phone/phone`
 1. Enter the following login info:
     1. Username: `pi`
-    1. Password: `blackswan`
+    1. Password: `PASSWORD`
     1. Workgroup: `WORKGROUP`
 1. Open "config.py" with a text editor to change configuration
 
@@ -69,7 +69,7 @@
 * Connect to `Phone` WiFi network or power up Raspberry Pi with ethernet cable connected
 * Run the following in console or other terminal emulator:
     `ssh pi@phone.local`
-* Enter password `blackswan`
+* Enter password `PASSWORD`
 * Navigate to `/home/pi/share` and edit `config.py`
 
 
